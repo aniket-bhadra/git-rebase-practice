@@ -13,6 +13,4 @@
 
 // c5
 
-//c5 from test branch
 
-//c6 from test branch
